@@ -44,5 +44,5 @@ Cada contato é representado por uma estrutura (`struct Contato`), que contém:
 ## 🚀 Como Usar
 
  ```bash
-git clone https://github.com/zailu-tech/agenda.git 
+git clone https://github.com/zailu-tech/agenda_contatos.git
 
